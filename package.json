@@ -1,0 +1,16 @@
+{
+  "name": "st2-privacy-check",
+  "version": "1.0.0",
+  "description": "Check a website's code for common trackers with no consent banner, contact forms with no privacy notice, and a missing privacy policy link. No dependencies.",
+  "type": "module",
+  "exports": "./check.mjs",
+  "bin": { "st2-privacy-check": "bin/st2-privacy-check.mjs" },
+  "files": ["bin/", "check.mjs", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["privacy", "consent", "cookie-consent", "dpdp", "dpdp-act", "india", "gdpr", "tracker", "website-audit", "cli"],
+  "author": "ST2 (swarajt2)",
+  "license": "MIT",
+  "homepage": "https://swarajt2.github.io/privacy-check.html",
+  "repository": { "type": "git", "url": "git+https://github.com/swarajt2/st2-privacy-check.git" },
+  "engines": { "node": ">=18.0.0" }
+}
